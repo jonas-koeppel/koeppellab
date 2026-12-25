@@ -126,14 +126,20 @@ body {
   text-decoration: none;
   color: var(--muted);
   padding: 0.4rem 0;
-  border-bottom: 2px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .site-nav a:hover,
 .site-nav a.active {
   color: var(--navy);
-  border-bottom-color: var(--sage);
+}
+
+@media (min-width: 1041px) {
+  .site-nav a:hover,
+  .site-nav a.active {
+    text-decoration: underline 2px var(--sage);
+    text-underline-offset: 0.55em;
+  }
 }
 
 .section {
@@ -278,7 +284,7 @@ h3 {
 .text-link {
   font-weight: 700;
   color: var(--sage);
-  text-underline-offset: 0.3em;
+  text-decoration: none;
 }
 
 .text-link:hover {
@@ -395,25 +401,60 @@ h3 {
 }
 
 .resource-list {
-  margin-top: 1.75rem;
+  margin-top: 2rem;
   display: grid;
-  gap: 0.95rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
 }
 
 .resource-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.2rem;
+  display: grid;
+  grid-template-columns: clamp(4rem, 8vw, 5.5rem) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
 }
 
-.resource-card p:last-child {
+.resource-icon {
+  border-radius: 28%;
+}
+
+.resource-icon:hover {
+  filter: brightness(1.15);
+}
+
+.resource-card img,
+.photo-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.resource-card p {
+  margin: 0.6rem 0;
   color: var(--muted);
-  margin-bottom: 0;
 }
 
-.resource-card .text-link {
-  flex-shrink: 0;
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+
+.lab-photos {
+  margin-top: 2.5rem;
+}
+
+.photo-strip {
+  margin-top: 1.25rem;
+  max-width: 860px;
+  display: grid;
+  grid-template-columns: repeat(2, 9fr 16fr);
+  gap: clamp(0.5rem, 1vw, 0.9rem);
+}
+
+.photo-strip img {
+  min-width: 0;
+  border-radius: 0.3rem;
 }
 
 .team-grid {
@@ -650,6 +691,11 @@ h3 {
 }
 
 @media (max-width: 980px) {
+  .resource-list {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
   .research-overview,
   .team-grid,
   .contact-grid,
@@ -769,8 +815,12 @@ h3 {
 
 
   .resource-card {
-    align-items: flex-start;
-    flex-direction: column;
+    grid-template-columns: min(18%, 4rem) minmax(0, 1fr);
+    gap: 0.875rem;
+  }
+
+  .photo-strip {
+    grid-template-columns: 9fr 16fr;
   }
 
   .pub-list {

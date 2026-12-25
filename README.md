@@ -34,6 +34,8 @@ Opening `index.html` directly is also useful for a quick static look, but use th
 | `index.html` | All page content, navigation, links, SEO and structured metadata |
 | `styles.css` | Colors, typography, layout, responsive rules, focus and motion styles |
 | `script.js` | Mobile menu, current-section navigation, header border, reveal effects |
+| `assets/lab/` | Web copies of lab photos. Keep originals in the ignored `lab_photos/` folder. |
+| `assets/resources/` | CytoFeather and T2T-HAP1 icons |
 | `assets/publications/` | Figures for the selected papers |
 | `assets/research/` | Chromosome illustration and three research diagrams |
 | `assets/team/` | Portraits and social icons |

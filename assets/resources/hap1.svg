@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>HAP1 chromosome</title>
+  <defs>
+    <linearGradient id="tile" x2="85%" y2="100%">
+      <stop stop-color="#25374b"/><stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop stop-color="#84e5ce"/><stop offset=".5" stop-color="#86d4f4"/><stop offset="1" stop-color="#c5b5ff"/>
+    </linearGradient>
+    <clipPath id="chromosome">
+      <path d="M-59-134a59 59 0 0 1 118 0v41c0 26-9 38-25 55 16 17 25 29 25 55v117a59 59 0 0 1-118 0V17c0-26 9-38 25-55-16-17-25-29-25-55Z"/>
+    </clipPath>
+  </defs>
+  <rect x="12" y="12" width="488" height="488" rx="140" fill="url(#tile)" stroke="#303e4e" stroke-width="8"/>
+  <g transform="translate(224 236) rotate(37)" clip-path="url(#chromosome)">
+    <rect x="-60" y="-193" width="120" height="386" fill="url(#band)"/>
+    <path d="M-59-132H59M-59 19H59M-59 124H59" stroke="#fff" stroke-opacity=".54" stroke-width="22"/>
+    <path d="M-59-86H59M-59 77H59" stroke="#1b4563" stroke-opacity=".27" stroke-width="32"/>
+  </g>
+  <circle cx="375" cy="280" r="17" fill="#a9caff"/>
+  <circle cx="315" cy="340" r="26" fill="#8be7d4"/>
+  <circle cx="375" cy="396" r="12" fill="#c5b5ff"/>
+</svg>
